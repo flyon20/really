@@ -1,0 +1,20 @@
+# Only the reviewed backend excerpts belong in this public repository.
+*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/docs/
+!/docs/backend-logic.md
+!/backend/
+!/backend/pyproject.toml
+!/backend/requirements.txt
+!/backend/app/
+!/backend/app/__init__.py
+!/backend/app/schemas.py
+!/backend/app/models.py
+!/backend/app/domain_excerpt.py
+!/backend/app/api_excerpt.py
+!/backend/tests/
+!/backend/tests/test_domain_excerpt.py
+!/backend/tests/test_contracts.py
+!/backend/tests/test_api_excerpt.py

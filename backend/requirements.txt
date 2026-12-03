@@ -1,0 +1,7 @@
+# Dependencies for reviewing and testing these excerpts only.
+fastapi==0.165.0
+httpx==0.29.0
+pydantic==2.14.4
+pytest==9.2.0
+ruff==0.17.6
+SQLAlchemy==2.0.58
